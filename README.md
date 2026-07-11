@@ -89,6 +89,7 @@ https://markdowntoolsonline.com/blog/how-to-convert-markdown-to-slides
 
 ```text
 Return the answer as clean Markdown. Use one H1 title, H2 section headings, concise bullet lists, and fenced code blocks with language names. Use tables only for structured comparisons. Do not include extra commentary before or after the Markdown.
+```
 
 ## Related Guides
 
