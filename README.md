@@ -39,11 +39,11 @@ This repo contains reusable Markdown resources:
 
 | Resource | Description |
 |---|---|
-| `github-readme-template.md` | Starter template for GitHub project READMEs |
-| `markdown-resume-template.md` | Simple Markdown resume template |
-| `documentation-page-template.md` | Documentation page structure |
-| `meeting-notes-template.md` | Markdown meeting notes format |
-| `ai-prompt-template.md` | Prompt for clean AI-generated Markdown |
+| [`templates/github-readme-template.md`](templates/github-readme-template.md) | Starter template for GitHub project READMEs |
+| [`templates/markdown-resume-template.md`](templates/markdown-resume-template.md) | Simple Markdown resume template |
+| [`templates/documentation-page-template.md`](templates/documentation-page-template.md) | Documentation page structure |
+| [`templates/meeting-notes-template.md`](templates/meeting-notes-template.md) | Markdown meeting notes format |
+| [`templates/ai-prompt-template.md`](templates/ai-prompt-template.md) | Prompt for clean AI-generated Markdown |
 
 ## Example Workflows
 
@@ -51,31 +51,25 @@ This repo contains reusable Markdown resources:
 
 Write your content in Markdown, preview it, then convert it to PDF.
 
-Tool:
-https://markdowntoolsonline.com/markdown-to-pdf
+Tool: [Markdown to PDF](https://markdowntoolsonline.com/markdown-to-pdf)
 
-Guide:
-https://markdowntoolsonline.com/blog/how-to-convert-markdown-to-pdf
+Guide: [How to Convert Markdown to PDF](https://markdowntoolsonline.com/blog/how-to-convert-markdown-to-pdf)
 
 ### Convert AI Output to Markdown
 
 ChatGPT, Claude, Gemini, and Grok often return Markdown-like output. Clean it in a preview editor, then export it to PDF, Word, HTML, or slides.
 
-Tool:
-https://markdowntoolsonline.com/markdown-preview
+Tool: [Markdown Preview Editor](https://markdowntoolsonline.com/markdown-preview)
 
-Guide:
-https://markdowntoolsonline.com/blog/convert-ai-output-to-markdown
+Guide: [How to Convert AI Output to Markdown](https://markdowntoolsonline.com/blog/convert-ai-output-to-markdown)
 
 ### Create Slides From Markdown
 
 Use headings and `---` slide breaks to turn Markdown into a presentation.
 
-Tool:
-https://markdowntoolsonline.com/markdown-to-slides
+Tool: [Markdown to Slides](https://markdowntoolsonline.com/markdown-to-slides)
 
-Guide:
-https://markdowntoolsonline.com/blog/how-to-convert-markdown-to-slides
+Guide: [How to Convert Markdown to Slides](https://markdowntoolsonline.com/blog/how-to-convert-markdown-to-slides)
 
 ## Recommended Markdown Workflow
 
