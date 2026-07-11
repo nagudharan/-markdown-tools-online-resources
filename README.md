@@ -89,3 +89,30 @@ https://markdowntoolsonline.com/blog/how-to-convert-markdown-to-slides
 
 ```text
 Return the answer as clean Markdown. Use one H1 title, H2 section headings, concise bullet lists, and fenced code blocks with language names. Use tables only for structured comparisons. Do not include extra commentary before or after the Markdown.
+
+## Related Guides
+
+- [Complete Markdown Cheat Sheet](https://markdowntoolsonline.com/blog/complete-markdown-cheat-sheet)
+- [How to Convert Markdown to PDF](https://markdowntoolsonline.com/blog/how-to-convert-markdown-to-pdf)
+- [How to Convert AI Output to Markdown](https://markdowntoolsonline.com/blog/convert-ai-output-to-markdown)
+- [How to Convert Markdown to Slides](https://markdowntoolsonline.com/blog/how-to-convert-markdown-to-slides)
+- [How to Write a GitHub README](https://markdowntoolsonline.com/blog/how-to-write-github-readme)
+- [Markdown for Technical Writing](https://markdowntoolsonline.com/blog/markdown-for-technical-writing)
+
+## Contributing
+
+Suggestions and pull requests are welcome.
+
+Good contributions include:
+
+- Better Markdown templates
+- README examples
+- Resume examples
+- Documentation templates
+- AI prompt templates
+- Markdown table examples
+- Markdown-to-PDF styling examples
+
+## License
+
+MIT
